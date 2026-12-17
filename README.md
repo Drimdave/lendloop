@@ -1,5 +1,14 @@
 # LendLoop
 
+<p align="left">
+  <a href="https://github.com/Drimdave/lendloop/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Drimdave/lendloop/ci.yml?branch=main&style=flat-square&label=CI" alt="CI status" /></a>
+  <img src="https://img.shields.io/badge/tests-38_passing-2ea44f?style=flat-square" alt="38 tests passing" />
+  <img src="https://img.shields.io/badge/Next.js-15-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js 15" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Clerk-Auth-6C47FF?style=flat-square" alt="Clerk" />
+  <img src="https://img.shields.io/badge/n8n-HMAC--SHA256-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
+</p>
+
 A neighbourhood board for lending and borrowing tools. Built as a take-home exercise: **Next.js (App Router) + Clerk + Convex + n8n**, TypeScript throughout.
 
 - Public page: company name, tagline, a read-only list of available tools (name and category only), and a "Sign in to lend or borrow" button wired to Clerk.
